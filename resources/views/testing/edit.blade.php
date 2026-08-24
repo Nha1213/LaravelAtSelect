@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/testing/2" method="post">
+        @csrf
+        @method('PUT')
+        <label>User Name:</label>
+        <input type="text" name="username" id="username">
+
+        <label>Password:</label>
+        <input type="password" name="password" id="password">
+
+        <input type="submit" name="submit" id="submit" value="edit">
+    </form>
+</body>
+</html>
